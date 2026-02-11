@@ -2,159 +2,134 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Aurora Pink | Liberdade e Cuidado</title>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    
     <script src="https://cdn.tailwindcss.com"></script>
+    
     <style>
-        :root {
-            --primary: #FF7597;
-            --secondary: #FFB3C6;
-            --dark: #2D1B20;
-        }
-        body { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--dark); background: #fff; }
+        :root { --primary: #FF7597; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
         .serif { font-family: 'Playfair Display', serif; }
-        .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.3); }
-        .bg-gradient-aurora { background: radial-gradient(circle at top right, #FFF5F7, #FFFFFF); }
-        .btn-premium {
+        
+        /* Botão pulsante para chamar atenção no celular */
+        .btn-mobile-pro {
             background: linear-gradient(135deg, #FF7597 0%, #E63946 100%);
-            box-shadow: 0 10px 25px -5px rgba(255, 117, 151, 0.4);
-            transition: all 0.3s ease;
+            animation: pulse-button 2s infinite;
         }
-        .btn-premium:hover { transform: translateY(-2px); box-shadow: 0 15px 30px -5px rgba(255, 117, 151, 0.6); }
-        .check-icon { color: #FF7597; }
-        .floating { animation: floating 3s ease-in-out infinite; }
-        @keyframes floating {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
+        
+        @keyframes pulse-button {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 117, 151, 0.7); }
+            70% { transform: scale(1.02); box-shadow: 0 0 0 15px rgba(255, 117, 151, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 117, 151, 0); }
         }
+
+        /* Ajuste de imagem para não pesar no carregamento mobile */
+        img { max-width: 100%; height: auto; object-fit: cover; }
     </style>
 </head>
-<body class="bg-gradient-aurora antialiased">
+<body class="bg-white text-slate-800">
 
-    <section class="relative pt-10 pb-20 overflow-hidden">
-        <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
-            <div class="z-10">
-                <div class="inline-flex items-center space-x-2 bg-pink-100 px-3 py-1 rounded-full mb-6 text-pink-600 font-bold text-xs uppercase tracking-widest">
-                    <span class="relative flex h-2 w-2">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-pink-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-pink-500"></span>
-                    </span>
-                    <span>Tecnologia em Clareamento Delicado</span>
-                </div>
-                <h1 class="serif text-4xl md:text-6xl leading-[1.1] mb-6">
-                    Recupere a <span class="text-pink-500 italic">confiança</span> da sua pele mais íntima.
-                </h1>
-                <p class="text-lg text-gray-600 mb-8 leading-relaxed max-w-lg">
-                    Diga adeus às manchas e à aspereza. O <strong>Aurora Pink</strong> foi criado para uniformizar, clarear e devolver o toque de seda às regiões que você mais cuida.
-                </p>
-                
-                <div class="space-y-4 mb-10">
-                    <div class="flex items-center space-x-3">
-                        <div class="bg-pink-100 p-1 rounded-full">✨</div>
-                        <span class="font-medium">Clareamento Progressivo e Seguro</span>
-                    </div>
-                    <div class="flex items-center space-x-3">
-                        <div class="bg-pink-100 p-1 rounded-full">✨</div>
-                        <span class="font-medium">Toque Aveludado Instantâneo</span>
-                    </div>
-                </div>
-
-                <a href="https://app.coinzz.com.br/checkout/aurora-pink-1-0" class="btn-premium text-white text-center block md:inline-block px-10 py-6 rounded-2xl font-extrabold text-xl uppercase tracking-tight">
-                    Quero Receber e Pagar na Entrega
-                </a>
-                <p class="mt-4 text-sm text-gray-400 font-medium">🛡️ Sem pagamento antecipado. Risco zero.</p>
+    <section class="relative pt-8 pb-12 px-5 bg-gradient-to-b from-pink-50 to-white">
+        <div class="text-center">
+            <div class="inline-block bg-pink-100 text-pink-600 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-4">
+                ✨ Tecnologia de Clareamento
             </div>
-
-            <div class="relative group">
-                <div class="absolute -inset-4 bg-pink-200 rounded-[3rem] blur-2xl opacity-30 group-hover:opacity-50 transition duration-1000"></div>
-                <img src="auroraimagem.png" alt="Pele hidratada" class="relative rounded-[2.5rem] shadow-2xl floating">
-            </div>
-        </div>
-    </section>
-
-    <section class="py-24 bg-white">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="serif text-3xl md:text-4xl mb-4 text-gray-900">💖 Por que o Aurora Pink é essencial para você?</h2>
-                <div class="h-1 w-20 bg-pink-400 mx-auto rounded-full"></div>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="glass p-8 rounded-3xl border-pink-50 hover:border-pink-200 transition-all">
-                    <div class="text-3xl mb-4">🧴</div>
-                    <h3 class="font-bold text-xl mb-3">Clareamento Íntimo</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">Fórmula exclusiva que uniformiza o tom da pele, reduzindo manchas escuras em áreas delicadas como virilhas e axilas.</p>
-                </div>
-                <div class="glass p-8 rounded-3xl border-pink-50 hover:border-pink-200 transition-all">
-                    <div class="text-3xl mb-4">💧</div>
-                    <h3 class="font-bold text-xl mb-3">Hidratação de Seda</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">Penetra profundamente nas camadas da derme, devolvendo o viço e a maciez que a rotina e a depilação tiram.</p>
-                </div>
-                <div class="glass p-8 rounded-3xl border-pink-50 hover:border-pink-200 transition-all">
-                    <div class="text-3xl mb-4">👙</div>
-                    <h3 class="font-bold text-xl mb-3">Liberdade Total</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed">Sinta-se segura e sem preocupações ao usar biquínis, shorts e roupas curtas. Sua pele, suas regras.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-24 bg-pink-50">
-        <div class="max-w-5xl mx-auto px-6">
-            <div class="bg-white rounded-[3rem] p-10 md:p-16 shadow-xl border border-pink-100 grid md:grid-cols-2 gap-12 items-center">
-                <div>
-                    <h2 class="serif text-3xl md:text-4xl mb-6">O que esperar do seu tratamento? ✨</h2>
-                    <p class="text-gray-600 mb-8">Com o uso contínuo, você não apenas cuida, você transforma a saúde da sua pele.</p>
-                    
-                    <ul class="space-y-5">
-                        <li class="flex items-start">
-                            <span class="bg-pink-100 p-1 rounded-md mr-3 text-pink-600">✓</span>
-                            <span class="text-gray-700 font-medium">Tom de pele homogêneo e livre de sombras escuras.</span>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="bg-pink-100 p-1 rounded-md mr-3 text-pink-600">✓</span>
-                            <span class="text-gray-700 font-medium">Redução gradual da aspereza entre as coxas.</span>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="bg-pink-100 p-1 rounded-md mr-3 text-pink-600">✓</span>
-                            <span class="text-gray-700 font-medium">Luminosidade natural e toque aveludado desde o 1º dia.</span>
-                        </li>
-                    </ul>
-                </div>
-                <div class="bg-pink-100 rounded-[2rem] p-4">
-                    <div class="bg-white rounded-[1.5rem] p-6 text-center italic text-gray-500 shadow-inner">
-                        <p class="mb-4">"É como se eu tivesse uma pele nova. As manchas da virilha que me incomodavam há anos finalmente estão desaparecendo."</p>
-                        <p class="font-bold text-pink-500 not-italic">— Juliana S., Cliente Aurora Pink</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-24 px-6 text-center">
-        <div class="max-w-3xl mx-auto">
-            <h2 class="serif text-4xl mb-6">Não corra riscos, apenas resultados.</h2>
-            <p class="text-lg text-gray-600 mb-10 leading-relaxed">
-                Você não precisa pagar agora. Peça seu <strong>Aurora Pink</strong>, receba no conforto do seu lar e realize o pagamento apenas no ato da entrega.
+            <h1 class="serif text-4xl leading-tight mb-5 text-slate-900">
+                Recupere a <span class="text-pink-500 italic">confiança</span> da sua pele íntima.
+            </h1>
+            <p class="text-base text-slate-600 mb-8 px-2">
+                Diga adeus às manchas e à aspereza. O <strong>Aurora Pink</strong> uniformiza e devolve o toque de seda às regiões que você mais cuida.
             </p>
             
-            <div class="bg-red-50 text-red-600 py-3 px-6 rounded-full inline-block font-bold text-sm mb-8 animate-pulse">
-                🚨 CONDIÇÃO ESPECIAL: PAGAMENTO NA ENTREGA DISPONÍVEL HOJE!
+            <div class="relative mb-10">
+                <div class="absolute inset-0 bg-pink-200 blur-3xl opacity-20 rounded-full"></div>
+                <img src="auroraimagem.png" 
+                     alt="Pele Perfeita" class="relative rounded-3xl shadow-xl border-4 border-white mx-auto w-full max-w-sm">
             </div>
 
-            <a href="https://app.coinzz.com.br/checkout/aurora-pink-1-0" class="btn-premium text-white block w-full md:w-auto md:inline-block px-12 py-7 rounded-2xl font-black text-2xl shadow-2xl transition-all">
-                QUERO MEU AURORA PINK AGORA
-            </a>
-            
-
+            <div class="sticky bottom-4 z-50 md:static">
+                <a href="https://app.coinzz.com.br/checkout/aurora-pink-1-0" 
+                   class="btn-mobile-pro text-white block w-full py-5 rounded-2xl font-black text-lg shadow-2xl uppercase">
+                    Quero Receber e Pagar na Entrega
+                </a>
+                <p class="text-[10px] text-slate-400 mt-2 font-bold uppercase tracking-tighter">
+                    🔒 Compra Segura • Pagamento no Recebimento
+                </p>
+            </div>
         </div>
     </section>
 
-    <footer class="py-10 border-t border-gray-100 text-center text-gray-400 text-xs">
-        <p>© 2026 Aurora Pink Cosmetologia Avançada. Todos os direitos reservados.</p>
+    <section class="py-12 px-6">
+        <h2 class="serif text-2xl text-center mb-8 italic">💖 Benefícios Reais</h2>
+        
+        <div class="space-y-4">
+            <div class="flex items-center p-4 bg-pink-50 rounded-2xl">
+                <span class="text-2xl mr-4">✨</span>
+                <p class="text-sm font-semibold">Clareia e uniformiza o tom em regiões íntimas.</p>
+            </div>
+            <div class="flex items-center p-4 bg-pink-50 rounded-2xl">
+                <span class="text-2xl mr-4">💧</span>
+                <p class="text-sm font-semibold">Hidrata profundamente: pele macia e viçosa.</p>
+            </div>
+            <div class="flex items-center p-4 bg-pink-50 rounded-2xl">
+                <span class="text-2xl mr-4">👙</span>
+                <p class="text-sm font-semibold">Mais confiança para usar biquínis e roupas curtas.</p>
+            </div>
+            <div class="flex items-center p-4 bg-pink-50 rounded-2xl">
+                <span class="text-2xl mr-4">🌿</span>
+                <p class="text-sm font-semibold">Ideal para todos os tipos de pele, inclusive sensíveis.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 px-6 bg-slate-900 text-white rounded-t-[3rem]">
+        <h2 class="serif text-3xl mb-6 text-pink-300 text-center">Resultados Visíveis</h2>
+        <p class="text-center text-slate-400 mb-8 text-sm">Com o uso contínuo, você notará:</p>
+        
+        <ul class="space-y-6">
+            <li class="flex items-start">
+                <span class="text-pink-500 mr-3 text-xl">●</span>
+                <p class="text-sm">Tom de pele mais homogêneo e sem sombras.</p>
+            </li>
+            <li class="flex items-start">
+                <span class="text-pink-500 mr-3 text-xl">●</span>
+                <p class="text-sm">Redução da aspereza em áreas de atrito (virilha e coxas).</p>
+            </li>
+            <li class="flex items-start">
+                <span class="text-pink-500 mr-3 text-xl">●</span>
+                <p class="text-sm">Luminosidade e toque de seda desde as primeiras aplicações.</p>
+            </li>
+        </ul>
+    </section>
+
+    <section class="py-12 px-6">
+        <div class="bg-pink-50 p-6 rounded-[2rem] border border-pink-100 italic text-center">
+            <div class="flex justify-center mb-3">⭐⭐⭐⭐⭐</div>
+            <p class="text-slate-700 text-sm mb-4">"Confesso que comprei porque só pagava na entrega... e me surpreendi com o resultado no clareamento!"</p>
+            <p class="font-bold text-pink-600 not-italic text-xs">— Mariana L., Cliente Satisfeita</p>
+        </div>
+    </section>
+
+    <section class="py-12 px-6 text-center">
+        <div class="border-2 border-dashed border-red-400 p-6 rounded-3xl">
+            <p class="text-red-600 font-bold text-xs mb-2">🚨 ESTOQUE LIMITADO PARA ENVIO HOJE</p>
+            <p class="text-sm text-slate-600 mb-6 font-medium">Você não precisa pagar agora. Peça, receba e pague apenas na entrega.</p>
+            
+            <a href="https://app.coinzz.com.br/checkout/aurora-pink-1-0" 
+               class="btn-mobile-pro text-white block w-full py-5 rounded-2xl font-black text-xl shadow-xl">
+                GARANTIR MEU AURORA PINK
+            </a>
+        </div>
+        
+
+
+    <footer class="py-6 text-center text-slate-400 text-[10px]">
+        <p>© 2026 Aurora Pink • Todos os direitos reservados.</p>
     </footer>
 
 </body>
